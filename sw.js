@@ -5,7 +5,6 @@ const CACHE = "xmas-tree-v5";
 
 // 安装时预缓存的核心资源（约 20MB，已去掉手机用不到的 nosimd 版 WASM，改用运行时按需缓存）
 const CORE = [
-  "./",
   "./index.html",
   "./styles.css",
   "./app.js",
@@ -31,7 +30,6 @@ const CORE = [
 
 // 这些文件联网时优先取最新，断网时回退缓存
 const SHELL = [
-  "./",
   "./index.html",
   "./styles.css",
   "./app.js",
