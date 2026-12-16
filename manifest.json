@@ -1,0 +1,31 @@
+{
+  "name": "A Christmas Wish · 手势圣诞树",
+  "short_name": "圣诞树",
+  "description": "手势交互粒子圣诞树：摄像头手势操控、照片上树、3D 烟花与祝福特效",
+  "id": "./",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#030b08",
+  "theme_color": "#030b08",
+  "categories": [
+    "entertainment",
+    "photo"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
